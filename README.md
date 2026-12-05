@@ -5,7 +5,7 @@
 
 $\color{#5d783a}{art⠀⠀by⠀⠀me}$
 
-<a href="https://cobaltpng.atabook.org">ata</a> $\color{#5d783a}{⟢}$ <a href="https://colormytree.me/2026/01JEV6YJ3MBKNZXY91P4MNYNMR">color my tree</a> $\color{#5d783a}{⟢}$ <a href="https://guns.lol/cobaltpng">guns.lol</a> $\color{#5d783a}{⟢}$ <a href="https://en.pronouns.page/@Cobaltpng/">pronouns</a> $\color{#5d783a}{⟢}$ <a href="https://cobblebob.straw.page">strawpage</a>
+<a href="https://cobaltpng.atabook.org">ata</a> $\color{#5d783a}{⟢}$ <a href="https://colormytree.me/2026/01JEV6YJ3MBKNZXY91P4MNYNMR">color my tree</a> $\color{#5d783a}{⟢}$ <a href="https://guns.lol/cobaltpng">guns.lol</a> $\color{#5d783a}{⟢}$ <a href="https://pronouns.cc/@Cobaltpng">pronouns</a> $\color{#5d783a}{⟢}$ <a href="https://cobblebob.straw.page">strawpage</a>
 
 <details><summary>🏆</summary>  
 
