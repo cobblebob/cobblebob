@@ -1,9 +1,4 @@
-<p align="center">
-<img src="https://file.garden/Z0TC-0mCggxGeVLO/Zombiesona%20in%20uniform.png" width="250" />
-</p>
-<div align="center">
-
-$\color{#5d783a}{art⠀⠀by⠀⠀me}$
+<img align="left" width="200" alt="image" src="https://files.catbox.moe/bsaq4j.png" />
 
 <a href="https://cobaltpng.atabook.org">ata</a> $\color{#5d783a}{⟢}$ <a href="https://colormytree.me/2026/01JEV6YJ3MBKNZXY91P4MNYNMR">color my tree</a> $\color{#5d783a}{⟢}$ <a href="https://guns.lol/cobaltpng">guns.lol</a> $\color{#5d783a}{⟢}$ <a href="https://pronouns.cc/@Cobaltpng">pronouns</a> $\color{#5d783a}{⟢}$ <a href="https://cobblebob.straw.page">strawpage</a>
 
